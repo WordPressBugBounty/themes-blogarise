@@ -342,6 +342,8 @@
     }
 
     range_live_load( 'side_main_logo_width', '.site-logo a.navbar-brand', [ 'width' ] );
+    range_live_load( 'blogarise_footer_logo_width', 'footer .footer-logo img', [ 'width' ] );
+    range_live_load( 'blogarise_footer_logo_height', 'footer .footer-logo img', [ 'height' ] );
 
 } )( jQuery );
 

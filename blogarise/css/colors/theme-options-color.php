@@ -157,12 +157,14 @@ function blogarise_customize_options() {
 	
 	$all_defaults = blogarise_get_default_theme_options();
 	
-    $blogarise_custom_css .= ' footer .footer-logo img{ width: '. esc_attr(get_theme_mod('blogarise_footer_logo_width','210')).'px; height: '. esc_attr(get_theme_mod('blogarise_footer_logo_height','70')).'px;}';
-	
 	$rangeValue = array(
 
 		'.site-logo a.navbar-brand' => array(
-			array( 'key' => 'side_main_logo_width', 'property' => 'width', 'media_query' => true, ),
+			array( 'key' => 'side_main_logo_width', 'property' => 'width' ),
+		),
+		'footer .footer-logo img' => array(
+			array( 'key' => 'blogarise_footer_logo_width', 'property' => 'width' ),
+			array( 'key' => 'blogarise_footer_logo_height', 'property' => 'height' ),
 		),
 	);
 		
