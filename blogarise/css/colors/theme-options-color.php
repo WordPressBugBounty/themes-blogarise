@@ -181,6 +181,17 @@ function blogarise_customize_options() {
 		}
 	}
 
+	$blogarise_footer_widget_background = get_theme_mod( 'blogarise_footer_widget_background' );
+	$blogarise_footer_overlay_color     = get_theme_mod( 'blogarise_footer_overlay_color' );
+
+	if( ! empty($blogarise_footer_widget_background)) {
+		$blogarise_custom_css .= 'footer.footer.back-img {	background-image: url("' . esc_url($blogarise_footer_widget_background) . '");}';
+		$blogarise_custom_css .= 'footer.footer .overlay { background: #0f1012bf; }';
+	}
+	if( ! empty($blogarise_footer_overlay_color)) {
+		$blogarise_custom_css .= 'footer.footer .overlay {	background:' . esc_attr($blogarise_footer_overlay_color) . ';}';
+	}
+
     if ( ! empty( $blogarise_custom_css ) ) {
         wp_add_inline_style( 'blogarise-style', $blogarise_custom_css );
     }

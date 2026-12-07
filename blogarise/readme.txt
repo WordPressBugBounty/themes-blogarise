@@ -4,8 +4,8 @@ Author: Themeansar
 Requires at least: WordPress 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.9.0
-Version: 1.9.0
+Stable tag: 1.9.1
+Version: 1.9.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: one-column, two-columns ,right-sidebar, flexible-header, custom-background, custom-header, custom-menu, editor-style, featured-images, footer-widgets,  theme-options, threaded-comments, rtl-language-support, translation-ready, full-width-template, custom-logo, blog, news
@@ -697,3 +697,6 @@ Fixed Heading Typography.
 
 = Version 1.9.0
 1. Added Range Control For Footer Logo Height & width.
+
+= Version 1.9.1
+1. Remove Inline Style for Footer.

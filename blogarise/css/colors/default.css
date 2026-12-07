@@ -910,7 +910,7 @@ a.error-btn,
 footer .overlay {
 	background: #0F1012;
 }
-footer.back-img .overlay {
+footer[style*="background-image"] .overlay {
 	background: #0f1012bf;
 }
 footer .widget_block h2 {

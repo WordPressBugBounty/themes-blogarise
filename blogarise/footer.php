@@ -13,10 +13,8 @@
 </div> 
 <!-- end missed -->
   <!--==================== FOOTER AREA ====================-->
-  <?php $blogarise_footer_widget_background = get_theme_mod('blogarise_footer_widget_background');
-  $blogarise_footer_overlay_color = get_theme_mod('blogarise_footer_overlay_color'); ?>
-  <footer class="footer<?php if($blogarise_footer_widget_background != '') { ?> back-img" style="background-image:url('<?php echo esc_url($blogarise_footer_widget_background);?>');" <?php } else { echo '"' ; }?>>
-    <div class="overlay" <?php if($blogarise_footer_widget_background != '') { ?>style="background-color: <?php echo esc_html($blogarise_footer_overlay_color);?>;" <?php }?>>     
+  <footer class="footer back-img">
+    <div class="overlay">     
         <?php do_action('blogarise_action_footer_widget_area'); 
         do_action('blogarise_action_footer_bottom_area'); ?>
       <div class="bs-footer-copyright">
