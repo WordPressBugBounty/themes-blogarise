@@ -4,8 +4,8 @@ Theme URI: https://themeansar.com/free-themes/blogarise/
 Author: Themeansar
 Author URI: http://themeansar.com
 Description: BlogArise is a fast, clean, modern-looking Best Responsive News Magazine WordPress theme. The theme is fully widgetized, so users can manage the content by using easy to use widgets. BlogArise is suitable for dynamic news, newspapers, magazine, publishers, blogs, editors, online and gaming magazines, newsportals,personal blogs, newspaper, publishing or review siteand any creative website. BlogArise is SEO friendly, WPML,Gutenberg, translation and RTL ready. Live preview : https://demos.themeansar.com/blogarise-demos/ and documentation at https://docs.themeansar.com/docs/blogarise/
-Version: 1.9.1
-Tested up to: 7.1
+Version: 1.9.2
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires at least: 6.0
 Tags: two-columns, three-columns, left-sidebar, right-sidebar, translation-ready, custom-background, custom-logo, featured-images, footer-widgets, full-width-template, blog, e-commerce, entertainment
@@ -412,10 +412,10 @@ blockquote {
 	border-radius: 10px;
 }
 blockquote::before {
-	content: "\f10d";
+	content: "\f205";
 	display: table;
 	float: left;
-	font-family: 'Font Awesome 5 Free';
+	font-family: 'dashicons';
 	font-size: 28px;
 	margin-top: 6px;
 	font-weight: 900;
@@ -2239,7 +2239,7 @@ html {
 	font-weight: 900;
 	position: relative;
 	display: inline-block;
-	padding-left: 5px;
+	padding-left: 2px;
 	padding-right: 1px;
 	text-decoration: inherit;
 	vertical-align: baseline;
@@ -2255,7 +2255,9 @@ html {
 	content: "\f07c";
 }
 .tag-links:before {
-	content: "\f02c";
+	content: "\f323";
+	font-family: 'dashicons';
+	font-size: 13px;
 }
 .bs-author-pic img {
 	width: 80px;
@@ -2491,8 +2493,8 @@ html {
 	display: inline-block;
 }
 .bs-page-breadcrumb>li+li:before {
-	content: "\f178";
-	font-family: 'Font Awesome 5 Free';
+	content: "\f345";
+    font-family: 'dashicons';
 	padding: 0 5px;
 }
 .bs-breadcrumb-section .bs-blog-category {
